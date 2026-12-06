@@ -1,0 +1,156 @@
+{
+  "workflow_type": "workflow_1",
+  "market": [
+    "douyin_cn",
+    "amazon_global"
+  ],
+  "top_candidates": [
+    {
+      "idea_id": "IDEA-001",
+      "idea_name": "磁吸多分区收纳板1",
+      "opportunity_source": {
+        "source_type": "爆款溯源",
+        "summary": "收纳散乱, 取用步骤多"
+      },
+      "target_users": [
+        "独居人群",
+        "桌搭用户"
+      ],
+      "core_pain_points": [
+        "收纳散乱",
+        "取用步骤多"
+      ],
+      "scenarios": [
+        "居家收纳",
+        "桌面使用"
+      ],
+      "migrated_features": [
+        "磁吸",
+        "模块化"
+      ],
+      "product_definition": "面向桌面收纳场景的磁吸+模块化轻小件工具",
+      "differentiation": "通过模块化分区和轻小件结构提升整理效率",
+      "cost_assessment": {
+        "material_delta_pct": 12,
+        "margin_cn_est": 35,
+        "margin_global_est": 48,
+        "status": "pass"
+      },
+      "logistics_assessment": {
+        "small_parcel_friendly": true,
+        "stackable": true,
+        "risk_notes": [
+          "适合扁平化包装"
+        ]
+      },
+      "ip_compliance_assessment": {
+        "risk_level": "low",
+        "risk_reason": [
+          "结构较常规，需做差异化外观"
+        ],
+        "design_patent_direction": [
+          "主体外观",
+          "分隔件",
+          "防尘盖",
+          "挂架配件"
+        ],
+        "accessory_matrix_direction": [
+          "补充分隔件",
+          "防尘盖",
+          "挂架配件"
+        ]
+      },
+      "recommended_platforms": [
+        "douyin_cn",
+        "amazon_global"
+      ],
+      "validation_next_steps": [
+        "用 3 个真实竞品做外观差异比对",
+        "补一版包装尺寸与毛利测算",
+        "人工确认是否存在平台限制词"
+      ],
+      "final_verdict": "ship"
+    },
+    {
+      "idea_id": "IDEA-002",
+      "idea_name": "模块化多分区收纳板2",
+      "opportunity_source": {
+        "source_type": "爆款溯源",
+        "summary": "收纳散乱, 取用步骤多"
+      },
+      "target_users": [
+        "独居人群",
+        "桌搭用户"
+      ],
+      "core_pain_points": [
+        "收纳散乱",
+        "取用步骤多"
+      ],
+      "scenarios": [
+        "居家收纳",
+        "桌面使用"
+      ],
+      "migrated_features": [
+        "模块化",
+        "模块化"
+      ],
+      "product_definition": "面向桌面收纳场景的模块化+模块化轻小件工具",
+      "differentiation": "通过模块化分区和轻小件结构提升整理效率",
+      "cost_assessment": {
+        "material_delta_pct": 12,
+        "margin_cn_est": 35,
+        "margin_global_est": 48,
+        "status": "pass"
+      },
+      "logistics_assessment": {
+        "small_parcel_friendly": true,
+        "stackable": true,
+        "risk_notes": [
+          "适合扁平化包装"
+        ]
+      },
+      "ip_compliance_assessment": {
+        "risk_level": "low",
+        "risk_reason": [
+          "结构较常规，需做差异化外观"
+        ],
+        "design_patent_direction": [
+          "主体外观",
+          "分隔件",
+          "防尘盖",
+          "挂架配件"
+        ],
+        "accessory_matrix_direction": [
+          "补充分隔件",
+          "防尘盖",
+          "挂架配件"
+        ]
+      },
+      "recommended_platforms": [
+        "douyin_cn",
+        "amazon_global"
+      ],
+      "validation_next_steps": [
+        "用 3 个真实竞品做外观差异比对",
+        "补一版包装尺寸与毛利测算",
+        "人工确认是否存在平台限制词"
+      ],
+      "final_verdict": "ship"
+    }
+  ],
+  "dropped_candidates": [],
+  "auto_generation": {
+    "enabled": false,
+    "workflow_source": "manual",
+    "goal_source": "manual",
+    "seed_source": "manual",
+    "profile_label": "manual",
+    "exploration_focus": []
+  },
+  "orchestration_notes": [
+    "Loaded prompts: 7",
+    "Route: agent_trend -> agent_feature_transfer -> agent_scenario -> agent_ip_guard -> main_agent_final_review -> agent_doc_beautifier",
+    "Main agent: 中枢调度主Agent",
+    "Auto diversification: manual"
+  ]
+}
